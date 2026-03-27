@@ -1,0 +1,169 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Flexbox Layout Lab</title>
+
+<style>
+
+/* Basic page styling */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:20px;
+}
+
+/* NAV FLEXBOX */
+nav ul{
+    list-style-type:none;
+    padding:0;
+    margin:0;
+    display:flex;
+    justify-content:space-evenly;
+    background-color:black;
+}
+
+nav ul li{
+    width:20%;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    display:block;
+    padding:10px;
+}
+
+/* MAIN FLEXBOX */
+main{
+    display:flex;
+}
+
+/* ARTICLE */
+article{
+    width:60%;
+    margin:1.5em 2.52525% 0 2.0202%;
+}
+
+/* IMAGE */
+article img{
+    max-width:100%;
+}
+
+/* ASIDE */
+aside{
+    width:40%;
+    padding:2.0202%;
+    max-width:200px;
+    min-height:180px;
+    background-color:#ffebc6;
+    margin:1.5em 2.0202% 0 0;
+}
+
+/* FOOTER */
+footer{
+    background-color:pink;
+    padding:20px;
+    text-align:center;
+}
+
+footer small{
+    font-size:0.8em;
+}
+/* Image Gallery Grid */
+#galGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+#galGrid img {
+  border: 1px solid #cccccc;
+  box-shadow: 2px 2px 6px 0px rgba(0,0,0,0.3);
+  max-width: 100%;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Header Placeholder Title</h2>
+<h3>Header Subtitle Placeholder</h3>
+</header>
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Page 2</a></li>
+<li><a href="#">Page 3</a></li>
+<li><a href="#">Page 4</a></li>
+</ul>
+</nav>
+
+<main>
+
+<article>
+
+<h1>Article Title Goes Here</h1>
+
+<img src="M8_Pic.png" alt="Website design sketch">
+
+<p>
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+nisi ut aliquip ex ea commodo consequat.
+</p>
+
+</article>
+
+<aside>
+
+<h2>A Little Aside Title</h2>
+
+<ol>
+<li>Lorem ipsum text</li>
+<li>Placeholder text item</li>
+<li>Example filler content</li>
+<li>Another list item</li>
+</ol>
+
+</aside>
+
+</main>
+
+
+<h2>Sample Image Gallery</h2>
+
+<section id="galGrid">
+  <img src="M8_Pic.png" alt="Sample image 1">
+  <img src="M8_Pic.png" alt="Sample image 2">
+  <img src="M8_Pic.png" alt="Sample image 3">
+  <img src="M8_Pic.png" alt="Sample image 4">
+  <img src="M8_Pic.png" alt="Sample image 5">
+  <img src="M8_Pic.png" alt="Sample image 6">
+</section>
+
+
+<footer>
+
+<p>
+<small>
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+</small>
+</p>
+
+</footer>
+
+</body>
+</html>
